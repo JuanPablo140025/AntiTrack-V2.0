@@ -1,0 +1,120 @@
+/* ===== FONDO ANIMADO ESTILO ANIME ===== */
+body{
+margin:0;
+padding:0;
+font-family:Arial, Helvetica, sans-serif;
+text-align:center;
+color:white;
+background: linear-gradient(270deg,#0b001a,#1a0033,#0b001a);
+background-size:600% 600%;
+animation:fondo 15s ease infinite;
+}
+
+@keyframes fondo{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* ===== TITULO ===== */
+.titulo{
+margin-top:30px;
+font-size:45px;
+color:#ff2bd6;
+text-shadow:0 0 20px #ff2bd6, 0 0 30px #ff6be6;
+}
+
+/* ===== FORMULARIO ===== */
+.formulario{
+margin-top:30px;
+}
+input{
+padding:12px;
+margin:5px;
+border-radius:10px;
+border:2px solid #ff2bd6;
+background:#1a0033;
+color:white;
+width:180px;
+transition:0.3s;
+}
+input:focus{
+box-shadow:0 0 10px #ff2bd6;
+outline:none;
+}
+button{
+padding:10px 15px;
+margin:5px;
+border:none;
+border-radius:10px;
+background:#ff2bd6;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+button:hover{
+background:#ff6be6;
+transform:scale(1.05);
+}
+
+/* ===== FILTRO ===== */
+.filtro{
+margin-top:20px;
+}
+
+/* ===== CONTENEDOR DE TARJETAS ===== */
+.contenedor{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+/* ===== TARJETAS DE ANIME ===== */
+.tarjeta{
+background:#1a0033;
+border:2px solid #ff2bd6;
+border-radius:15px;
+padding:15px;
+margin:10px;
+width:220px;
+box-shadow:0 0 15px #ff2bd6;
+transition:0.3s;
+}
+.tarjeta:hover{
+transform:translateY(-5px) scale(1.05);
+box-shadow:0 0 25px #ff2bd6, 0 0 50px #ff6be6;
+}
+.tarjeta h3{
+margin:5px;
+color:#ff6be6;
+text-shadow:0 0 10px #ff6be6;
+}
+.tarjeta p{
+margin:5px;
+color:#ffffffaa;
+}
+
+/* ===== BOTON ELIMINAR ===== */
+.botonEliminar{
+background:red;
+margin-top:10px;
+padding:5px 10px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+color:white;
+transition:0.3s;
+}
+.botonEliminar:hover{
+background:#ff3355;
+box-shadow:0 0 10px red;
+}
+
+/* ===== CONTADOR ===== */
+#contador{
+margin-top:25px;
+font-size:22px;
+color:#00ffff;
+text-shadow:0 0 10px #00ffff;
+}

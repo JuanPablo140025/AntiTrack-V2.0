@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>AniTrack v2.0</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1 class="titulo">🎌 AniTrack v2.0</h1>
+
+<div class="formulario">
+<input id="nombre" placeholder="Nombre del anime">
+<input id="genero" placeholder="Género">
+<input id="episodios" type="number" placeholder="Episodios vistos">
+<button onclick="agregarAnime()">Agregar Anime</button>
+</div>
+
+<div class="filtro">
+<input id="buscarGenero" placeholder="Filtrar por género">
+<button onclick="filtrarGenero()">Filtrar</button>
+<button onclick="renderizarLista()">Mostrar todos</button>
+</div>
+
+<h2 id="contador">Episodios vistos: 0</h2>
+
+<div id="lista" class="contenedor"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
